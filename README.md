@@ -1,49 +1,34 @@
-data-ai-week-3/
-
-# Telecom Churn Prediction
+# Telecom Churn Prediction Project
 
 ## Overview
-This project provides a simple, automated pipeline for predicting customer churn using a telecom dataset and a machine learning model.
+Comprehensive analysis and prediction of customer churn using multiple machine learning approaches, featuring advanced feature engineering, hyperparameter tuning, and model comparison.
 
-## Project Structure
-```
-data-ai-week-3/
-├── data/
-│   └── telecom_churn_dataset.csv   # Main dataset
-├── run_churn_prediction.py         # Main script for churn prediction
-├── requirements.txt                # Project dependencies
-├── LICENSE
-└── README.md
-```
-
-## Installation
-
-1. Create a virtual environment:
-  ```bash
-  python -m venv venv
-  source venv/bin/activate  # On Windows: venv\Scripts\activate
-  ```
-2. Install dependencies:
-  ```bash
-  pip install -r requirements.txt
-  ```
-
-## Usage
-
-Run the churn prediction pipeline:
+### Option 1: Jupyter Notebook (Recommended for learning)
 ```bash
-python run_churn_prediction.py
+jupyter notebook notebooks/telecom_churn_prediction_final.ipynb
 ```
-
-You can also specify options:
+### Option 2: Advanced Script
 ```bash
-python run_churn_prediction.py --model tree
+python telecom_churn_model.py
 ```
 
-## Data
+## Results Summary
 
-The main dataset is `data/telecom_churn_dataset.csv`, which contains customer features and a churn label. You can replace this file with your own data as long as the columns match.
+```bash
+python final_analysis.py
+```
 
-## License
+- Best Model: Decision Tree (80% accuracy)
+- Key Improvement: Feature engineering increased accuracy by 20%
+- Why Decision Tree: Captures non-linear relationships and feature interactions
 
-This project is licensed under the GNU GPL v3 License - see the LICENSE file for details.
+## Key Features
+- Multiple implementation approaches (basic to advanced)
+- Comprehensive feature engineering
+- Hyperparameter optimization
+- Cross-validation evaluation
+- Model performance comparison
+
+## Contributors
+- medvall
+- cktistak
