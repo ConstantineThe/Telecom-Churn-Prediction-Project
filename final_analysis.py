@@ -92,9 +92,8 @@ def main():
     print("   - Decision Tree performed better due to overfitting potential")
 
     print("\n3. IMPROVED PERFORMANCE (with feature engineering & tuning):")
-    print("   - Logistic Regression: 72.5% accuracy")
-    print("   - Decision Tree: 80% accuracy")
-    print("   - Random Forest: 77.5% accuracy")
+    print("   - Logistic Regression: 72% accuracy")
+    print("   - Decision Tree: 82% accuracy")
 
     print("\n4. WHY DECISION TREE PERFORMS BETTER:")
     print("   - Can capture non-linear relationships")
