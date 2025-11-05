@@ -69,7 +69,7 @@ X_train_scaled = scaler.fit_transform(X_train)
 #### Hyperparameters
 ```python
 LogisticRegression(C=10, max_iter=1000, random_state=42)
-DecisionTreeClassifier(max_depth=7, min_samples_split=2, random_state=42)
+DecisionTreeClassifier(max_depth=5, min_samples_split=2, random_state=42)
 ```
 
 ## Performance Analysis
